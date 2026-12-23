@@ -138,7 +138,6 @@ class FullPipelineE2E(unittest.TestCase):
         r = requests.post(
             f"{API}/rag",
             json={"query": f"Why did batch {self.batch} fail quality inspection?", "dq_min": 0.75},
-            headers=headers,
             timeout=30,
         )
         print("\n========== RAG RESPONSE ==========")
